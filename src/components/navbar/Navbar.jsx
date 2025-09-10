@@ -29,7 +29,7 @@ export default function NavbarMUI() {
 
   return (
     <AppBar position="sticky" className={style.appbar}>
-      <Container maxWidth="lg">
+      <div className="container">
         <Toolbar disableGutters>
           {/*  Desktop logo */}
           <Typography
@@ -110,7 +110,7 @@ export default function NavbarMUI() {
             ))}
           </Box>
         </Toolbar>
-      </Container>
+      </div>
     </AppBar>
   );
 }
