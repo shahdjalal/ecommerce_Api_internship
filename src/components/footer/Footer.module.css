@@ -1,0 +1,12 @@
+.footer{
+
+   background-color: var(--mainColor)  ;
+    color: var( --mainFontColor);
+    padding: 100px 0;
+    text-align: center;
+    margin-top: 70px;
+}
+
+p{
+    font-size: 20px;
+}

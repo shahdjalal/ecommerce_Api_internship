@@ -1,0 +1,25 @@
+
+
+.appbar {
+  background-color: var(--mainColor) !important;
+  padding: 20px 0 !important;
+  box-shadow: var(--boxShahdow);
+  z-index: 100;
+}
+
+.logo {
+  font-size: 30px !important;
+  font-weight: bold !important;
+  color: var( --mainFontColor) !important;
+  text-decoration: none;
+}
+
+.link {
+  color: var( --mainFontColor) !important;
+  font-weight: bold !important;
+
+}
+
+.active {
+  background-color: rgba(255, 255, 255, 0.15) !important;
+}

@@ -1,0 +1,15 @@
+button{
+
+    background-color: var(--mainColor)  !important;
+    color: var( --mainFontColor) !important;
+}
+
+h2{
+
+    color:  var(--mainColor)  !important;
+  
+}
+
+.error{
+    color: red;
+}
